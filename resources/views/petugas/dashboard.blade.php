@@ -6,7 +6,8 @@
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>Dashboard Petugas Klinik</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     <style>
         :root {
             --primary: #0ea5e9;
@@ -444,6 +445,22 @@
         @media (max-width: 430px) {
             .poli-grid { grid-template-columns: 1fr; }
         }
+
+        /* logout */
+        .btn-logout {
+    border: none;
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 9px 14px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-logout:hover {
+    background: #fecaca;
+}
     </style>
 </head>
 
@@ -457,26 +474,43 @@
         </div>
 
         <div class="menu-title">Menu Utama</div>
-        <ul class="sidebar-menu">
-            <li class="active">
-                <a href="#"><span>📊</span><span>Dashboard</span></a>
-            </li>
-            <li>
-                <a href="#"><span>⏳</span><span>Antrean</span></a>
-            </li>
-            <li>
-                <a href="#"><span>👥</span><span>Data Pasien</span></a>
-            </li>
-            <li>
-                <a href="/petugas/pendaftaran"><span>📝</span><span>Pendaftaran</span></a>
-            </li>
-            <li>
-                <a href="#"><span>📈</span><span>Laporan</span></a>
-            </li>
-            <li>
-                <a href="#"><span>⚙️</span><span>Pengaturan</span></a>
-            </li>
-        </ul>
+       <ul class="sidebar-menu">
+    <li class="active">
+        <a href="{{ route('petugas.dashboard') }}">
+            <span>📊</span><span>Dashboard</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="{{ route('petugas.antrian') }}">
+            <span>⏳</span><span>Antrean</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="{{ route('petugas.pasien') }}">
+            <span>👥</span><span>Data Pasien</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="{{ route('petugas.pendaftaran') }}">
+            <span>📝</span><span>Pendaftaran</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="{{ route('petugas.laporan') }}">
+            <span>📈</span><span>Laporan</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="{{ route('petugas.pengaturan') }}">
+            <span>⚙️</span><span>Pengaturan</span>
+        </a>
+    </li>
+</ul>
 
         <div class="sidebar-footer">Sistem Manajemen Antrean<br>© {{ date('Y') }} Klinik Hub</div>
     </aside>
@@ -489,12 +523,23 @@
             </div>
 
             <div class="profile">
-                <div class="avatar">🧑‍⚕️</div>
-                <div class="profile-info">
-                    <div class="profile-name">Petugas Andi</div>
-                    <div class="profile-role">Petugas Klinik</div>
-                </div>
-            </div>
+    <div class="avatar">🧑‍⚕️</div>
+
+    <div class="profile-info">
+        <div class="profile-name">
+            {{ Auth::user()->name }}
+        </div>
+        <div class="profile-role">Petugas Klinik</div>
+    </div>
+
+    <form action="{{ route('petugas.logout') }}" method="POST">
+        @csrf
+        <button type="submit" class="btn-logout">
+            <i class="bi bi-box-arrow-right"></i>
+            Logout
+        </button>
+    </form>
+</div>
         </header>
 
         <section class="content">

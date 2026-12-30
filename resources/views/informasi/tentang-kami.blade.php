@@ -9,7 +9,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tentang Kami - Puskesmas Sidorejo</title>
+    <title>Tentang Kami - Puskesmas Sejahtera</title>
     <style>
         * {
             box-sizing: border-box;
@@ -207,7 +207,7 @@
         <div class="container">
             <a href="{{ url('/beranda') }}" class="btn-kembali">← Kembali ke Beranda</a>
             <h1>Tentang Kami</h1>
-            <p>Mengenal lebih dekat profil, visi, dan komitmen pelayanan kesehatan Puskesmas Sidorejo.</p>
+            <p>Mengenal lebih dekat profil, visi, dan komitmen pelayanan kesehatan Puskesmas Sejahtera.</p>
         </div>
     </div>
 
@@ -215,9 +215,9 @@
     <div class="container">
         <!-- CARD PROFIL & VISI MISI -->
         <div class="content-card">
-            <h3>🏥 Profil Puskesmas Sidorejo</h3>
+            <h3>🏥 Profil Puskesmas Sejahtera</h3>
             <p>
-                Puskesmas Sidorejo merupakan pusat kesehatan masyarakat yang berdedikasi untuk memberikan pelayanan kesehatan tingkat pertama yang bermutu, merata, dan terjangkau bagi seluruh masyarakat. Kami berkomitmen untuk mengutamakan keselamatan pasien serta meningkatkan derajat kesehatan masyarakat melalui upaya promotif, preventif, kuratif, dan rehabilitatif.
+                Puskesmas Sejahtera merupakan pusat kesehatan masyarakat yang berdedikasi untuk memberikan pelayanan kesehatan tingkat pertama yang bermutu, merata, dan terjangkau bagi seluruh masyarakat. Kami berkomitmen untuk mengutamakan keselamatan pasien serta meningkatkan derajat kesehatan masyarakat melalui upaya promotif, preventif, kuratif, dan rehabilitatif.
             </p>
             <p>
                 Didukung oleh tenaga medis dan paramedis yang profesional serta fasilitas penunjang yang memadai, kami terus berinovasi dalam memberikan kemudahan layanan, salah satunya melalui sistem pendaftaran antrean online ini.
@@ -245,7 +245,7 @@
         <!-- CARD STRUKTUR ORGANISASI -->
         <div class="content-card">
             <h3>👥 Struktur Organisasi Puskesmas</h3>
-            <p>Susunan pimpinan dan penanggung jawab layanan kesehatan di Puskesmas Sidorejo.</p>
+            <p>Susunan pimpinan dan penanggung jawab layanan kesehatan di Puskesmas Sejahtera.</p>
             
             <div class="org-chart">
                 <!-- PIMPINAN UTAMA (Kepala Puskesmas) -->
