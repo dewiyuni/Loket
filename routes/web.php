@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\AntreanController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\PetugasAuthController;
 
 // =========================
 // HALAMAN PASIEN
@@ -40,9 +41,13 @@ Route::get('/tentang-kami', function () {
 // PETUGAS
 // =========================
 
+// Route untuk menampilkan halaman login
 Route::get('/petugas/login', function () {
     return view('petugas.login');
 });
+
+// Route untuk memproses data login (menuju Controller database)
+Route::post('/petugas/login', [App\Http\Controllers\PetugasAuthController::class, 'login'])->name('petugas.login.submit');
 
 Route::get('/petugas/dashboard', [AntreanController::class, 'index'])->name('petugas.dashboard');
 // Route API untuk update status antrean lewat JavaScript Fetch
